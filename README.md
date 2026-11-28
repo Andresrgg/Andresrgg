@@ -1,6 +1,6 @@
 # Hi there, I'm Andrés! 👋 
 
-### 🎓 Bridging Tech & Business 
+### 🎓
 **Computer Science & Business Administration Dual Degree @ UCM**
 
 ---
